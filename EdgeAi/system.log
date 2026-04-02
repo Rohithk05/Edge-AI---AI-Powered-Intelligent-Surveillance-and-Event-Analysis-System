@@ -1,0 +1,634 @@
+2026-02-23 12:54:04,536 [WARNING] From C:\Users\ROHITH KARTHIKEYA\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-02-23 12:54:06,821 [INFO] Use pytorch device_name: cpu
+2026-02-23 12:54:06,822 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-02-23 12:54:10,689 [INFO] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-23 12:54:11,990 [INFO] Initializing Edge AI System...
+2026-02-23 12:54:12,924 [INFO] Loaded 5 active rules.
+2026-02-23 12:54:12,925 [INFO] All components initialized successfully.
+2026-02-23 12:54:12,939 [INFO] System Started in Background Thread.
+2026-02-23 12:54:45,038 [INFO] [EVENT] Person entryed via Main Entrance
+2026-02-23 12:54:45,321 [INFO] [EVENT] Abnormal crowd velocity: 24.4 px/frame
+2026-02-23 12:54:45,579 [INFO] [EVENT] Abnormal crowd velocity: 21.5 px/frame
+2026-02-23 12:54:45,802 [INFO] [EVENT] Abnormal crowd velocity: 15.5 px/frame
+2026-02-23 12:54:49,316 [INFO] [EVENT] Loitering detected: ID 2 for 5.0s
+2026-02-23 12:54:52,543 [INFO] [EVENT] Loitering detected: ID 6 for 5.4s
+2026-02-23 12:54:59,752 [INFO] [EVENT] Loitering detected: ID 8 for 5.5s
+2026-02-23 12:55:06,170 [INFO] [EVENT] Loitering detected: ID 7 for 5.0s
+2026-02-23 12:55:06,459 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:55:10,288 [INFO] [EVENT] Loitering detected: ID 11 for 5.0s
+2026-02-23 12:55:12,849 [INFO] [EVENT] Loitering detected: ID 13 for 6.4s
+2026-02-23 12:55:19,455 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:55:31,825 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:55:46,226 [INFO] [EVENT] Loitering detected: ID 19 for 5.1s
+2026-02-23 12:56:10,211 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:56:11,531 [INFO] [EVENT] Loitering detected: ID 23 for 5.4s
+2026-02-23 12:56:13,352 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:56:18,285 [INFO] [EVENT] Loitering detected: ID 36 for 5.2s
+2026-02-23 12:56:18,566 [INFO] [EVENT] Loitering detected: ID 37 for 5.2s
+2026-02-23 12:56:20,305 [WARNING] Occupancy Alarm! Count: 7 > 5
+2026-02-23 12:56:21,043 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:56:21,298 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:56:21,542 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:56:26,141 [INFO] [EVENT] Loitering detected: ID 40 for 5.1s
+2026-02-23 12:56:39,445 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:56:59,696 [INFO] [EVENT] Loitering detected: ID 47 for 5.1s
+2026-02-23 12:57:06,711 [INFO] [EVENT] Loitering detected: ID 50 for 5.4s
+2026-02-23 12:57:07,443 [INFO] [EVENT] Abnormal crowd velocity: 15.8 px/frame
+2026-02-23 12:57:21,057 [INFO] [EVENT] Loitering detected: ID 58 for 5.5s
+2026-02-23 12:57:21,063 [INFO] [EVENT] Loitering detected: ID 59 for 5.0s
+2026-02-23 12:57:22,603 [INFO] [EVENT] Loitering detected: ID 56 for 5.1s
+2026-02-23 12:57:23,870 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:57:29,003 [INFO] [EVENT] Loitering detected: ID 59 for 5.1s
+2026-02-23 12:57:32,615 [INFO] [EVENT] Loitering detected: ID 58 for 6.0s
+2026-02-23 12:57:39,707 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:57:51,245 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:58:01,806 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:58:07,024 [INFO] [EVENT] Loitering detected: ID 70 for 5.2s
+2026-02-23 12:58:09,929 [INFO] [EVENT] Loitering detected: ID 58 for 5.2s
+2026-02-23 12:58:15,413 [INFO] [EVENT] Loitering detected: ID 74 for 5.0s
+2026-02-23 12:58:16,897 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:58:22,004 [INFO] [EVENT] Loitering detected: ID 58 for 5.1s
+2026-02-23 12:58:27,108 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:58:30,195 [INFO] [EVENT] Loitering detected: ID 76 for 5.3s
+2026-02-23 12:58:30,199 [INFO] [EVENT] Loitering detected: ID 59 for 5.0s
+2026-02-23 12:58:32,723 [INFO] [EVENT] Loitering detected: ID 87 for 5.8s
+2026-02-23 12:58:33,649 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:33,873 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:34,090 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:34,324 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:35,777 [INFO] [EVENT] Loitering detected: ID 78 for 5.2s
+2026-02-23 12:58:37,140 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:58:53,316 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:58:54,226 [INFO] [EVENT] Loitering detected: ID 93 for 5.4s
+2026-02-23 12:58:55,356 [INFO] [EVENT] Loitering detected: ID 58 for 5.7s
+2026-02-23 12:58:55,562 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:55,670 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:55,773 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:55,875 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:55,982 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,093 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,206 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,307 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,422 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,526 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,636 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,740 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,849 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:56,954 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 12:58:57,064 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 12:58:57,181 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 12:58:57,289 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 12:58:57,397 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 12:58:57,498 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 12:58:57,611 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 12:58:57,721 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:57,825 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:57,938 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:58,037 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:58,152 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:58,294 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:58,423 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:58,524 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:58:58,643 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 12:59:00,327 [INFO] [EVENT] Loitering detected: ID 96 for 5.1s
+2026-02-23 12:59:04,087 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 12:59:07,756 [INFO] [EVENT] Loitering detected: ID 102 for 5.3s
+2026-02-23 12:59:09,149 [INFO] [EVENT] Loitering detected: ID 105 for 5.1s
+2026-02-23 12:59:27,681 [INFO] [EVENT] Loitering detected: ID 87 for 5.3s
+2026-02-23 15:22:41,916 [WARNING] From C:\Users\ROHITH KARTHIKEYA\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-02-23 15:22:45,938 [INFO] Use pytorch device_name: cpu
+2026-02-23 15:22:45,938 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-02-23 15:22:50,358 [INFO] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-23 15:22:53,378 [INFO] Initializing Edge AI System...
+2026-02-23 15:22:54,378 [INFO] Loaded 5 active rules.
+2026-02-23 15:22:54,378 [INFO] All components initialized successfully.
+2026-02-23 15:22:54,388 [INFO] System Started in Background Thread.
+2026-02-23 15:23:00,944 [INFO] [EVENT] Loitering detected: ID 1 for 5.0s
+2026-02-23 15:23:00,946 [INFO] [EVENT] Loitering detected: ID 2 for 5.0s
+2026-02-23 15:23:00,947 [INFO] [EVENT] Loitering detected: ID 3 for 5.0s
+2026-02-23 15:23:39,613 [INFO] [EVENT] Loitering detected: ID 3 for 5.2s
+2026-02-23 15:24:00,468 [INFO] [EVENT] Person entryed via Main Entrance
+2026-02-23 15:24:08,971 [INFO] [EVENT] Loitering detected: ID 21 for 5.0s
+2026-02-23 15:24:23,939 [INFO] [EVENT] Loitering detected: ID 21 for 5.2s
+2026-02-23 15:24:39,958 [INFO] [EVENT] Loitering detected: ID 28 for 5.0s
+2026-02-23 15:25:03,827 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 15:25:19,167 [INFO] [EVENT] Person exited via Main Entrance
+2026-02-23 15:25:56,571 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 15:25:56,571 [INFO] [EVENT] Loitering detected: ID 55 for 5.1s
+2026-02-23 15:25:57,526 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 15:25:57,865 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 15:25:58,174 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 15:25:58,464 [INFO] [EVENT] Crowd density detected: 7 people in Central Plaza Crowd
+2026-02-23 15:25:58,777 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:08,659 [INFO] [EVENT] Loitering detected: ID 64 for 5.0s
+2026-02-23 15:26:17,869 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-23 15:26:17,870 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:18,219 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:18,544 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:18,833 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:21,837 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:22,143 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:22,399 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:22,658 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:26:22,927 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-23 15:27:26,574 [WARNING] From C:\Users\ROHITH KARTHIKEYA\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-02-23 15:27:28,295 [INFO] Use pytorch device_name: cpu
+2026-02-23 15:27:28,295 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-02-23 15:27:32,455 [INFO] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-23 15:27:32,674 [INFO] Initializing Edge AI System...
+2026-02-23 15:27:33,254 [INFO] Loaded 5 active rules.
+2026-02-23 15:27:33,254 [INFO] All components initialized successfully.
+2026-02-23 15:27:33,263 [INFO] System Started in Background Thread.
+2026-02-23 15:27:39,531 [INFO] [EVENT] Loitering detected: ID 1 for 5.1s
+2026-02-23 15:27:42,336 [INFO] [EVENT] Abnormal crowd velocity: 15.9 px/frame
+2026-02-23 15:27:44,024 [INFO] [EVENT] Loitering detected: ID 5 for 5.3s
+2026-02-23 15:27:46,275 [INFO] [EVENT] Abnormal crowd velocity: 15.3 px/frame
+2026-02-23 15:27:46,552 [INFO] [EVENT] Abnormal crowd velocity: 21.3 px/frame
+2026-02-23 15:27:46,873 [INFO] [EVENT] Abnormal crowd velocity: 23.9 px/frame
+2026-02-23 15:27:47,194 [INFO] [EVENT] Abnormal crowd velocity: 23.5 px/frame
+2026-02-23 15:27:48,364 [INFO] [EVENT] Person entryed via Main Entrance
+2026-02-23 15:27:56,744 [INFO] [EVENT] Abnormal crowd velocity: 17.0 px/frame
+2026-02-23 15:27:56,972 [INFO] [EVENT] Abnormal crowd velocity: 16.8 px/frame
+2026-02-23 15:27:57,217 [INFO] [EVENT] Abnormal crowd velocity: 17.0 px/frame
+2026-02-23 15:27:57,450 [INFO] [EVENT] Abnormal crowd velocity: 17.2 px/frame
+2026-02-23 15:27:57,715 [INFO] [EVENT] Loitering detected: ID 6 for 5.2s
+2026-02-23 15:27:57,718 [INFO] [EVENT] Abnormal crowd velocity: 15.9 px/frame
+2026-02-23 15:27:57,944 [INFO] [EVENT] Abnormal crowd velocity: 18.1 px/frame
+2026-02-23 15:27:58,162 [INFO] [EVENT] Abnormal crowd velocity: 30.1 px/frame
+2026-02-23 15:27:58,428 [INFO] [EVENT] Loitering detected: ID 8 for 5.2s
+2026-02-23 15:27:58,430 [INFO] [EVENT] Abnormal crowd velocity: 35.1 px/frame
+2026-02-23 15:27:58,670 [INFO] [EVENT] Abnormal crowd velocity: 35.6 px/frame
+2026-02-23 15:27:58,915 [INFO] [EVENT] Abnormal crowd velocity: 30.0 px/frame
+2026-02-23 15:28:40,841 [INFO] [EVENT] Abnormal crowd velocity: 15.8 px/frame
+2026-02-23 15:28:41,100 [INFO] [EVENT] Abnormal crowd velocity: 21.0 px/frame
+2026-02-23 15:28:41,337 [INFO] [EVENT] Person exited via Main Entrance
+2026-02-23 15:28:41,339 [INFO] [EVENT] Abnormal crowd velocity: 24.1 px/frame
+2026-02-23 15:28:41,829 [INFO] [EVENT] Abnormal crowd velocity: 24.4 px/frame
+2026-02-23 15:28:49,330 [INFO] Shutdown signal received.
+2026-02-23 15:28:49,585 [INFO] Cleaning up resources...
+2026-02-23 15:28:49,977 [INFO] Shutdown Complete.
+2026-02-24 09:48:22,239 [WARNING] From C:\Users\ROHITH KARTHIKEYA\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-02-24 09:48:26,101 [INFO] Use pytorch device_name: cpu
+2026-02-24 09:48:26,102 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-02-24 09:48:31,233 [INFO] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-24 09:48:33,240 [INFO] Initializing Edge AI System...
+2026-02-24 09:48:34,142 [INFO] Loaded 5 active rules.
+2026-02-24 09:48:34,143 [INFO] All components initialized successfully.
+2026-02-24 09:48:34,153 [INFO] System Started in Background Thread.
+2026-02-24 09:48:38,961 [INFO] [EVENT] Person exited via Main Entrance
+2026-02-24 09:48:40,639 [INFO] [EVENT] Loitering detected: ID 1 for 5.0s
+2026-02-24 09:48:40,642 [INFO] [EVENT] Loitering detected: ID 2 for 5.0s
+2026-02-24 09:49:05,615 [INFO] [EVENT] Abnormal crowd velocity: 17.0 px/frame
+2026-02-24 09:49:05,920 [INFO] [EVENT] Abnormal crowd velocity: 18.2 px/frame
+2026-02-24 09:49:06,214 [INFO] [EVENT] Abnormal crowd velocity: 16.5 px/frame
+2026-02-24 09:49:08,865 [INFO] [EVENT] Loitering detected: ID 8 for 5.3s
+2026-02-24 09:49:30,269 [INFO] [EVENT] Loitering detected: ID 16 for 5.7s
+2026-02-24 09:49:33,520 [INFO] [EVENT] Abnormal crowd velocity: 20.2 px/frame
+2026-02-24 09:49:33,851 [INFO] [EVENT] Abnormal crowd velocity: 33.5 px/frame
+2026-02-24 09:49:34,169 [INFO] [EVENT] Abnormal crowd velocity: 34.2 px/frame
+2026-02-24 09:49:34,466 [INFO] [EVENT] Abnormal crowd velocity: 34.9 px/frame
+2026-02-24 09:49:34,773 [INFO] [EVENT] Abnormal crowd velocity: 34.4 px/frame
+2026-02-24 09:49:35,100 [INFO] [EVENT] Abnormal crowd velocity: 31.7 px/frame
+2026-02-24 09:49:35,462 [INFO] [EVENT] Abnormal crowd velocity: 32.5 px/frame
+2026-02-24 09:49:35,844 [INFO] [EVENT] Abnormal crowd velocity: 35.0 px/frame
+2026-02-24 09:49:42,836 [INFO] [EVENT] Loitering detected: ID 16 for 5.3s
+2026-02-24 09:50:38,106 [INFO] [EVENT] Abnormal crowd velocity: 16.0 px/frame
+2026-02-24 09:50:39,704 [INFO] [EVENT] Abnormal crowd velocity: 15.3 px/frame
+2026-02-24 09:50:40,884 [INFO] [EVENT] Abnormal crowd velocity: 17.7 px/frame
+2026-02-24 09:50:59,537 [INFO] [EVENT] Abnormal crowd velocity: 16.6 px/frame
+2026-02-24 09:50:59,867 [INFO] [EVENT] Abnormal crowd velocity: 24.0 px/frame
+2026-02-24 09:51:00,739 [INFO] [EVENT] Abnormal crowd velocity: 26.8 px/frame
+2026-02-24 09:51:01,231 [INFO] [EVENT] Abnormal crowd velocity: 26.3 px/frame
+2026-02-24 09:51:15,961 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 09:52:08,722 [INFO] [EVENT] Loitering detected: ID 34 for 5.0s
+2026-02-24 09:52:11,848 [INFO] [EVENT] Loitering detected: ID 38 for 5.9s
+2026-02-24 09:52:15,946 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 09:52:15,956 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 09:53:11,638 [INFO] [EVENT] Loitering detected: ID 53 for 5.0s
+2026-02-24 09:53:22,526 [INFO] [EVENT] Loitering detected: ID 56 for 5.1s
+2026-02-24 09:53:22,846 [INFO] [EVENT] Loitering detected: ID 58 for 5.1s
+2026-02-24 09:53:28,235 [INFO] [EVENT] Abnormal crowd velocity: 16.4 px/frame
+2026-02-24 09:53:28,457 [INFO] [EVENT] Abnormal crowd velocity: 18.3 px/frame
+2026-02-24 09:53:28,675 [INFO] [EVENT] Abnormal crowd velocity: 19.1 px/frame
+2026-02-24 09:53:29,253 [INFO] [EVENT] Abnormal crowd velocity: 15.1 px/frame
+2026-02-24 09:53:31,436 [INFO] [EVENT] Abnormal crowd velocity: 15.5 px/frame
+2026-02-24 09:53:32,367 [INFO] [EVENT] Abnormal crowd velocity: 18.4 px/frame
+2026-02-24 09:53:32,590 [INFO] [EVENT] Abnormal crowd velocity: 19.4 px/frame
+2026-02-24 09:53:32,811 [INFO] [EVENT] Abnormal crowd velocity: 27.4 px/frame
+2026-02-24 09:53:33,686 [INFO] [EVENT] Abnormal crowd velocity: 26.6 px/frame
+2026-02-24 09:53:43,457 [INFO] [EVENT] Loitering detected: ID 67 for 5.1s
+2026-02-24 09:53:48,257 [INFO] [EVENT] Loitering detected: ID 70 for 5.0s
+2026-02-24 09:54:03,593 [INFO] [EVENT] Loitering detected: ID 70 for 5.2s
+2026-02-24 09:54:18,366 [INFO] [EVENT] Abnormal crowd velocity: 17.1 px/frame
+2026-02-24 09:54:18,625 [INFO] [EVENT] Abnormal crowd velocity: 16.5 px/frame
+2026-02-24 09:54:23,971 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 09:54:24,252 [INFO] [EVENT] Abnormal crowd velocity: 16.8 px/frame
+2026-02-24 09:54:42,710 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 09:54:42,990 [INFO] [EVENT] Abnormal crowd velocity: 15.2 px/frame
+2026-02-24 09:54:49,819 [INFO] [EVENT] Abnormal crowd velocity: 15.5 px/frame
+2026-02-24 09:55:36,793 [INFO] [EVENT] Abnormal crowd velocity: 16.6 px/frame
+2026-02-24 09:55:37,119 [INFO] [EVENT] Abnormal crowd velocity: 16.5 px/frame
+2026-02-24 09:55:41,562 [INFO] [EVENT] Abnormal crowd velocity: 15.2 px/frame
+2026-02-24 09:55:41,898 [INFO] [EVENT] Abnormal crowd velocity: 15.4 px/frame
+2026-02-24 09:56:07,416 [INFO] [EVENT] Abnormal crowd velocity: 17.2 px/frame
+2026-02-24 09:56:07,654 [INFO] [EVENT] Abnormal crowd velocity: 16.7 px/frame
+2026-02-24 09:56:07,904 [INFO] [EVENT] Abnormal crowd velocity: 19.4 px/frame
+2026-02-24 09:56:08,139 [INFO] [EVENT] Abnormal crowd velocity: 29.4 px/frame
+2026-02-24 09:56:08,480 [INFO] [EVENT] Abnormal crowd velocity: 23.5 px/frame
+2026-02-24 09:56:08,736 [INFO] [EVENT] Abnormal crowd velocity: 23.4 px/frame
+2026-02-24 09:56:08,977 [INFO] [EVENT] Abnormal crowd velocity: 27.1 px/frame
+2026-02-24 09:56:09,201 [INFO] [EVENT] Abnormal crowd velocity: 26.7 px/frame
+2026-02-24 09:56:09,414 [INFO] [EVENT] Abnormal crowd velocity: 25.5 px/frame
+2026-02-24 09:56:09,628 [INFO] [EVENT] Loitering detected: ID 123 for 5.1s
+2026-02-24 09:56:13,180 [INFO] [EVENT] Loitering detected: ID 126 for 5.0s
+2026-02-24 09:56:31,607 [INFO] [EVENT] Loitering detected: ID 132 for 5.0s
+2026-02-24 09:56:41,987 [INFO] [EVENT] Loitering detected: ID 116 for 5.4s
+2026-02-24 09:57:26,439 [INFO] [EVENT] Loitering detected: ID 145 for 5.1s
+2026-02-24 09:58:03,075 [INFO] [EVENT] Loitering detected: ID 148 for 5.0s
+2026-02-24 09:58:07,535 [INFO] [EVENT] Loitering detected: ID 154 for 5.2s
+2026-02-24 09:58:11,134 [INFO] [EVENT] Loitering detected: ID 147 for 5.1s
+2026-02-24 09:58:53,181 [INFO] [EVENT] Loitering detected: ID 164 for 5.2s
+2026-02-24 09:59:07,287 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 09:59:08,235 [INFO] [EVENT] Loitering detected: ID 167 for 5.0s
+2026-02-24 09:59:10,788 [INFO] [EVENT] Loitering detected: ID 164 for 5.2s
+2026-02-24 09:59:16,624 [INFO] [EVENT] Loitering detected: ID 171 for 5.4s
+2026-02-24 09:59:17,375 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 09:59:28,664 [INFO] [EVENT] Loitering detected: ID 172 for 5.2s
+2026-02-24 09:59:34,442 [INFO] [EVENT] Abnormal crowd velocity: 16.9 px/frame
+2026-02-24 09:59:34,686 [INFO] [EVENT] Abnormal crowd velocity: 15.9 px/frame
+2026-02-24 09:59:34,917 [INFO] [EVENT] Abnormal crowd velocity: 17.2 px/frame
+2026-02-24 09:59:40,725 [INFO] [EVENT] Loitering detected: ID 184 for 6.5s
+2026-02-24 09:59:52,867 [INFO] [EVENT] Loitering detected: ID 192 for 5.6s
+2026-02-24 10:00:16,755 [INFO] [EVENT] Loitering detected: ID 203 for 5.0s
+2026-02-24 10:00:19,339 [INFO] [EVENT] Loitering detected: ID 205 for 5.3s
+2026-02-24 10:00:19,341 [INFO] [EVENT] Loitering detected: ID 206 for 5.1s
+2026-02-24 10:00:36,839 [INFO] [EVENT] Loitering detected: ID 205 for 5.0s
+2026-02-24 10:00:48,442 [INFO] [EVENT] Loitering detected: ID 223 for 5.0s
+2026-02-24 10:00:54,465 [INFO] [EVENT] Loitering detected: ID 222 for 5.3s
+2026-02-24 10:00:59,343 [INFO] [EVENT] Abnormal crowd velocity: 16.9 px/frame
+2026-02-24 10:00:59,560 [INFO] [EVENT] Abnormal crowd velocity: 19.7 px/frame
+2026-02-24 10:00:59,795 [INFO] [EVENT] Abnormal crowd velocity: 19.6 px/frame
+2026-02-24 10:01:19,637 [INFO] [EVENT] Loitering detected: ID 228 for 5.1s
+2026-02-24 10:01:30,581 [INFO] [EVENT] Abnormal crowd velocity: 18.7 px/frame
+2026-02-24 10:01:30,799 [INFO] [EVENT] Abnormal crowd velocity: 23.2 px/frame
+2026-02-24 10:01:31,031 [INFO] [EVENT] Abnormal crowd velocity: 16.8 px/frame
+2026-02-24 10:01:31,256 [INFO] [EVENT] Abnormal crowd velocity: 17.2 px/frame
+2026-02-24 10:02:14,516 [INFO] [EVENT] Abnormal crowd velocity: 19.6 px/frame
+2026-02-24 10:02:16,626 [INFO] [EVENT] Abnormal crowd velocity: 19.1 px/frame
+2026-02-24 10:02:16,856 [INFO] [EVENT] Abnormal crowd velocity: 15.5 px/frame
+2026-02-24 10:02:25,579 [INFO] [EVENT] Loitering detected: ID 247 for 5.4s
+2026-02-24 10:02:52,335 [INFO] [EVENT] Loitering detected: ID 260 for 5.1s
+2026-02-24 10:02:57,894 [INFO] [EVENT] Abnormal crowd velocity: 24.2 px/frame
+2026-02-24 10:02:58,115 [INFO] [EVENT] Abnormal crowd velocity: 16.9 px/frame
+2026-02-24 10:02:58,343 [INFO] [EVENT] Abnormal crowd velocity: 20.8 px/frame
+2026-02-24 10:03:00,447 [INFO] [EVENT] Abnormal crowd velocity: 15.1 px/frame
+2026-02-24 10:03:06,341 [INFO] [EVENT] Abnormal crowd velocity: 18.2 px/frame
+2026-02-24 10:03:06,570 [INFO] [EVENT] Abnormal crowd velocity: 21.6 px/frame
+2026-02-24 10:03:07,424 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:03:13,784 [INFO] [EVENT] Loitering detected: ID 260 for 5.0s
+2026-02-24 10:03:20,273 [INFO] [EVENT] Abnormal crowd velocity: 23.7 px/frame
+2026-02-24 10:03:20,501 [INFO] [EVENT] Abnormal crowd velocity: 39.9 px/frame
+2026-02-24 10:03:20,730 [INFO] [EVENT] Abnormal crowd velocity: 41.0 px/frame
+2026-02-24 10:03:20,981 [INFO] [EVENT] Abnormal crowd velocity: 39.1 px/frame
+2026-02-24 10:03:21,215 [INFO] [EVENT] Abnormal crowd velocity: 22.2 px/frame
+2026-02-24 10:03:21,983 [INFO] [EVENT] Abnormal crowd velocity: 22.6 px/frame
+2026-02-24 10:03:22,156 [INFO] [EVENT] Abnormal crowd velocity: 21.1 px/frame
+2026-02-24 10:03:22,337 [INFO] [EVENT] Abnormal crowd velocity: 16.8 px/frame
+2026-02-24 10:03:22,494 [INFO] [EVENT] Abnormal crowd velocity: 18.0 px/frame
+2026-02-24 10:03:23,675 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:03:24,738 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:25,080 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:25,353 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:25,545 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:25,737 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:25,923 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:26,191 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:26,408 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:26,708 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:03:27,817 [INFO] [EVENT] Loitering detected: ID 268 for 5.7s
+2026-02-24 10:03:28,176 [INFO] [EVENT] Loitering detected: ID 275 for 5.2s
+2026-02-24 10:03:31,970 [INFO] [EVENT] Loitering detected: ID 274 for 5.3s
+2026-02-24 10:03:39,535 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:04:04,453 [INFO] [EVENT] Abnormal crowd velocity: 24.9 px/frame
+2026-02-24 10:04:04,621 [INFO] [EVENT] Abnormal crowd velocity: 24.9 px/frame
+2026-02-24 10:04:04,765 [INFO] [EVENT] Abnormal crowd velocity: 25.1 px/frame
+2026-02-24 10:04:04,899 [INFO] [EVENT] Abnormal crowd velocity: 23.6 px/frame
+2026-02-24 10:04:05,037 [INFO] [EVENT] Abnormal crowd velocity: 23.7 px/frame
+2026-02-24 10:04:05,181 [INFO] [EVENT] Abnormal crowd velocity: 23.8 px/frame
+2026-02-24 10:04:05,315 [INFO] [EVENT] Abnormal crowd velocity: 23.5 px/frame
+2026-02-24 10:04:05,464 [INFO] [EVENT] Abnormal crowd velocity: 23.2 px/frame
+2026-02-24 10:04:05,620 [INFO] [EVENT] Abnormal crowd velocity: 23.2 px/frame
+2026-02-24 10:04:05,766 [INFO] [EVENT] Abnormal crowd velocity: 22.9 px/frame
+2026-02-24 10:04:05,895 [INFO] [EVENT] Abnormal crowd velocity: 23.4 px/frame
+2026-02-24 10:04:06,056 [INFO] [EVENT] Abnormal crowd velocity: 23.3 px/frame
+2026-02-24 10:04:06,221 [INFO] [EVENT] Abnormal crowd velocity: 23.4 px/frame
+2026-02-24 10:04:06,370 [INFO] [EVENT] Abnormal crowd velocity: 23.4 px/frame
+2026-02-24 10:04:16,702 [INFO] [EVENT] Loitering detected: ID 291 for 5.2s
+2026-02-24 10:04:22,161 [INFO] [EVENT] Loitering detected: ID 292 for 5.0s
+2026-02-24 10:04:23,699 [INFO] [EVENT] Abnormal crowd velocity: 15.4 px/frame
+2026-02-24 10:04:23,863 [INFO] [EVENT] Abnormal crowd velocity: 15.8 px/frame
+2026-02-24 10:04:26,621 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:04:40,793 [INFO] [EVENT] Abnormal crowd velocity: 22.1 px/frame
+2026-02-24 10:04:40,951 [INFO] [EVENT] Abnormal crowd velocity: 21.0 px/frame
+2026-02-24 10:04:41,208 [INFO] [EVENT] Abnormal crowd velocity: 21.9 px/frame
+2026-02-24 10:04:41,361 [INFO] [EVENT] Abnormal crowd velocity: 22.6 px/frame
+2026-02-24 10:04:41,504 [INFO] [EVENT] Abnormal crowd velocity: 22.5 px/frame
+2026-02-24 10:04:41,650 [INFO] [EVENT] Abnormal crowd velocity: 22.6 px/frame
+2026-02-24 10:04:41,800 [INFO] [EVENT] Abnormal crowd velocity: 22.6 px/frame
+2026-02-24 10:04:41,944 [INFO] [EVENT] Abnormal crowd velocity: 22.5 px/frame
+2026-02-24 10:04:42,090 [INFO] [EVENT] Abnormal crowd velocity: 22.5 px/frame
+2026-02-24 10:04:42,239 [INFO] [EVENT] Abnormal crowd velocity: 22.4 px/frame
+2026-02-24 10:04:42,385 [INFO] [EVENT] Abnormal crowd velocity: 22.6 px/frame
+2026-02-24 10:04:42,528 [INFO] [EVENT] Abnormal crowd velocity: 22.4 px/frame
+2026-02-24 10:04:42,675 [INFO] [EVENT] Abnormal crowd velocity: 22.3 px/frame
+2026-02-24 10:04:43,221 [INFO] [EVENT] Abnormal crowd velocity: 15.1 px/frame
+2026-02-24 10:04:58,434 [INFO] [EVENT] Abnormal crowd velocity: 15.8 px/frame
+2026-02-24 10:05:01,015 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 10:05:01,600 [INFO] [EVENT] Abnormal crowd velocity: 18.8 px/frame
+2026-02-24 10:05:02,488 [INFO] [EVENT] Abnormal crowd velocity: 24.4 px/frame
+2026-02-24 10:05:02,936 [INFO] [EVENT] Abnormal crowd velocity: 21.1 px/frame
+2026-02-24 10:05:04,518 [INFO] [EVENT] Abnormal crowd velocity: 26.4 px/frame
+2026-02-24 10:05:04,689 [INFO] [EVENT] Abnormal crowd velocity: 23.2 px/frame
+2026-02-24 10:05:04,861 [INFO] [EVENT] Abnormal crowd velocity: 20.0 px/frame
+2026-02-24 10:05:10,295 [INFO] [EVENT] Loitering detected: ID 308 for 5.8s
+2026-02-24 10:06:10,358 [INFO] [EVENT] Abnormal crowd velocity: 16.4 px/frame
+2026-02-24 10:06:31,357 [INFO] [EVENT] Abnormal crowd velocity: 15.2 px/frame
+2026-02-24 10:06:31,516 [INFO] [EVENT] Abnormal crowd velocity: 15.8 px/frame
+2026-02-24 10:06:41,313 [INFO] [EVENT] Loitering detected: ID 327 for 5.3s
+2026-02-24 10:06:51,917 [INFO] [EVENT] Abnormal crowd velocity: 31.2 px/frame
+2026-02-24 10:06:57,316 [INFO] [EVENT] Abnormal crowd velocity: 16.0 px/frame
+2026-02-24 10:06:57,587 [INFO] [EVENT] Abnormal crowd velocity: 20.3 px/frame
+2026-02-24 10:07:05,537 [INFO] [EVENT] Loitering detected: ID 334 for 5.7s
+2026-02-24 10:07:16,953 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 10:07:17,158 [INFO] [EVENT] Abnormal crowd velocity: 15.9 px/frame
+2026-02-24 10:07:24,322 [INFO] [EVENT] Abnormal crowd velocity: 16.1 px/frame
+2026-02-24 10:07:24,541 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:07:28,290 [INFO] [EVENT] Loitering detected: ID 344 for 5.1s
+2026-02-24 10:07:46,325 [INFO] [EVENT] Loitering detected: ID 353 for 5.0s
+2026-02-24 10:07:48,125 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:07:48,298 [INFO] [EVENT] Loitering detected: ID 356 for 5.2s
+2026-02-24 10:08:12,134 [INFO] [EVENT] Loitering detected: ID 368 for 6.1s
+2026-02-24 10:08:26,675 [INFO] [EVENT] Abnormal crowd velocity: 18.4 px/frame
+2026-02-24 10:08:26,938 [INFO] [EVENT] Abnormal crowd velocity: 17.3 px/frame
+2026-02-24 10:08:30,890 [INFO] [EVENT] Abnormal crowd velocity: 15.2 px/frame
+2026-02-24 10:08:31,436 [INFO] [EVENT] Abnormal crowd velocity: 16.8 px/frame
+2026-02-24 10:08:41,413 [INFO] [EVENT] Loitering detected: ID 382 for 5.1s
+2026-02-24 10:08:41,616 [INFO] [EVENT] Loitering detected: ID 383 for 5.2s
+2026-02-24 10:08:56,112 [INFO] [EVENT] Abnormal crowd velocity: 16.9 px/frame
+2026-02-24 10:08:56,340 [INFO] [EVENT] Abnormal crowd velocity: 20.5 px/frame
+2026-02-24 10:08:56,565 [INFO] [EVENT] Abnormal crowd velocity: 23.6 px/frame
+2026-02-24 10:08:56,750 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:08:57,392 [INFO] [EVENT] Abnormal crowd velocity: 20.8 px/frame
+2026-02-24 10:08:57,606 [INFO] [EVENT] Abnormal crowd velocity: 24.2 px/frame
+2026-02-24 10:08:57,830 [INFO] [EVENT] Abnormal crowd velocity: 25.0 px/frame
+2026-02-24 10:08:58,061 [INFO] [EVENT] Abnormal crowd velocity: 18.5 px/frame
+2026-02-24 10:09:00,397 [INFO] [EVENT] Loitering detected: ID 383 for 5.2s
+2026-02-24 10:09:11,040 [INFO] [EVENT] Loitering detected: ID 383 for 5.0s
+2026-02-24 10:09:22,634 [INFO] [EVENT] Loitering detected: ID 383 for 5.2s
+2026-02-24 10:09:47,585 [INFO] [EVENT] Loitering detected: ID 395 for 5.2s
+2026-02-24 10:10:05,007 [INFO] [EVENT] Loitering detected: ID 397 for 5.6s
+2026-02-24 10:10:15,526 [INFO] [EVENT] Loitering detected: ID 395 for 5.1s
+2026-02-24 10:10:28,215 [INFO] [EVENT] Loitering detected: ID 397 for 5.1s
+2026-02-24 10:10:51,261 [INFO] [EVENT] Abnormal crowd velocity: 16.6 px/frame
+2026-02-24 10:10:52,402 [INFO] [EVENT] Loitering detected: ID 403 for 6.1s
+2026-02-24 10:11:26,836 [INFO] [EVENT] Loitering detected: ID 421 for 5.1s
+2026-02-24 10:11:28,004 [INFO] [EVENT] Loitering detected: ID 403 for 5.0s
+2026-02-24 10:11:30,163 [INFO] [EVENT] Loitering detected: ID 424 for 5.1s
+2026-02-24 10:11:31,632 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:11:31,633 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:11:31,988 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:11:32,173 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:11:32,376 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:11:32,592 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:11:32,788 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:11:37,126 [INFO] [EVENT] Loitering detected: ID 428 for 5.5s
+2026-02-24 10:11:44,010 [WARNING] From C:\Users\ROHITH KARTHIKEYA\AppData\Local\Programs\Python\Python313\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-02-24 10:11:46,931 [INFO] Use pytorch device_name: cpu
+2026-02-24 10:11:46,932 [INFO] Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-02-24 10:11:47,468 [INFO] [EVENT] Loitering detected: ID 430 for 5.5s
+2026-02-24 10:11:51,017 [INFO] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-02-24 10:11:51,519 [INFO] Initializing Edge AI System...
+2026-02-24 10:11:52,345 [INFO] Loaded 5 active rules.
+2026-02-24 10:11:52,345 [INFO] All components initialized successfully.
+2026-02-24 10:11:52,361 [INFO] System Started in Background Thread.
+2026-02-24 10:12:06,082 [INFO] [EVENT] Loitering detected: ID 442 for 5.1s
+2026-02-24 10:12:10,648 [INFO] [EVENT] Loitering detected: ID 445 for 5.1s
+2026-02-24 10:12:13,944 [INFO] [EVENT] Loitering detected: ID 428 for 5.0s
+2026-02-24 10:12:14,744 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:12:31,994 [INFO] [EVENT] Abnormal crowd velocity: 15.7 px/frame
+2026-02-24 10:12:32,143 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 10:12:32,270 [INFO] [EVENT] Abnormal crowd velocity: 18.8 px/frame
+2026-02-24 10:12:32,413 [INFO] [EVENT] Abnormal crowd velocity: 19.1 px/frame
+2026-02-24 10:12:32,563 [INFO] [EVENT] Abnormal crowd velocity: 19.5 px/frame
+2026-02-24 10:12:34,657 [INFO] [EVENT] Loitering detected: ID 445 for 5.0s
+2026-02-24 10:12:38,776 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:12:44,518 [INFO] [EVENT] Loitering detected: ID 460 for 6.1s
+2026-02-24 10:12:44,520 [INFO] [EVENT] Loitering detected: ID 462 for 5.7s
+2026-02-24 10:12:54,125 [INFO] [EVENT] Abnormal crowd velocity: 16.6 px/frame
+2026-02-24 10:12:55,771 [INFO] [EVENT] Abnormal crowd velocity: 16.4 px/frame
+2026-02-24 10:13:01,671 [INFO] [EVENT] Loitering detected: ID 464 for 5.3s
+2026-02-24 10:13:08,669 [INFO] [EVENT] Loitering detected: ID 468 for 5.1s
+2026-02-24 10:13:11,912 [INFO] [EVENT] Loitering detected: ID 442 for 5.2s
+2026-02-24 10:13:26,407 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:13:26,408 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:26,629 [INFO] [EVENT] Loitering detected: ID 476 for 5.1s
+2026-02-24 10:13:26,633 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:26,784 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:26,938 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:27,365 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:27,579 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:27,803 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:28,024 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:28,220 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:28,411 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:28,412 [INFO] [EVENT] Abnormal crowd velocity: 15.2 px/frame
+2026-02-24 10:13:28,596 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:28,599 [INFO] [EVENT] Abnormal crowd velocity: 17.6 px/frame
+2026-02-24 10:13:28,783 [INFO] [EVENT] Abnormal crowd velocity: 20.0 px/frame
+2026-02-24 10:13:28,946 [INFO] [EVENT] Abnormal crowd velocity: 18.8 px/frame
+2026-02-24 10:13:29,138 [INFO] [EVENT] Abnormal crowd velocity: 16.9 px/frame
+2026-02-24 10:13:29,331 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:29,702 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:29,892 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:30,090 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:13:45,770 [INFO] [EVENT] Loitering detected: ID 497 for 5.2s
+2026-02-24 10:14:20,971 [INFO] [EVENT] Abnormal crowd velocity: 16.0 px/frame
+2026-02-24 10:14:22,683 [INFO] [EVENT] Abnormal crowd velocity: 15.0 px/frame
+2026-02-24 10:14:23,525 [INFO] [EVENT] Abnormal crowd velocity: 17.4 px/frame
+2026-02-24 10:14:24,017 [INFO] [EVENT] Abnormal crowd velocity: 15.9 px/frame
+2026-02-24 10:14:29,613 [INFO] [EVENT] Abnormal crowd velocity: 27.0 px/frame
+2026-02-24 10:14:29,752 [INFO] [EVENT] Abnormal crowd velocity: 18.8 px/frame
+2026-02-24 10:14:29,885 [INFO] [EVENT] Abnormal crowd velocity: 17.2 px/frame
+2026-02-24 10:14:30,147 [INFO] [EVENT] Abnormal crowd velocity: 21.4 px/frame
+2026-02-24 10:14:54,165 [INFO] [EVENT] Loitering detected: ID 521 for 5.0s
+2026-02-24 10:15:01,832 [INFO] [EVENT] Abnormal crowd velocity: 24.0 px/frame
+2026-02-24 10:15:01,966 [INFO] [EVENT] Abnormal crowd velocity: 32.8 px/frame
+2026-02-24 10:15:02,102 [INFO] [EVENT] Abnormal crowd velocity: 39.0 px/frame
+2026-02-24 10:15:02,230 [INFO] [EVENT] Abnormal crowd velocity: 39.0 px/frame
+2026-02-24 10:15:02,339 [INFO] [EVENT] Abnormal crowd velocity: 55.1 px/frame
+2026-02-24 10:15:02,454 [INFO] [EVENT] Abnormal crowd velocity: 21.6 px/frame
+2026-02-24 10:15:02,703 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:15:02,822 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:15:02,952 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:15:03,072 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:15:03,171 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:15:03,272 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:15:03,396 [INFO] [EVENT] Abnormal crowd velocity: 16.3 px/frame
+2026-02-24 10:15:04,325 [INFO] [EVENT] Abnormal crowd velocity: 19.9 px/frame
+2026-02-24 10:15:04,451 [INFO] [EVENT] Abnormal crowd velocity: 24.7 px/frame
+2026-02-24 10:15:04,582 [INFO] [EVENT] Abnormal crowd velocity: 26.8 px/frame
+2026-02-24 10:15:04,712 [INFO] [EVENT] Abnormal crowd velocity: 40.0 px/frame
+2026-02-24 10:15:04,839 [INFO] [EVENT] Abnormal crowd velocity: 21.4 px/frame
+2026-02-24 10:15:06,363 [INFO] [EVENT] Abnormal crowd velocity: 39.0 px/frame
+2026-02-24 10:15:06,486 [INFO] [EVENT] Abnormal crowd velocity: 51.2 px/frame
+2026-02-24 10:15:06,617 [INFO] [EVENT] Abnormal crowd velocity: 56.8 px/frame
+2026-02-24 10:15:06,817 [INFO] [EVENT] Abnormal crowd velocity: 64.2 px/frame
+2026-02-24 10:15:06,959 [INFO] [EVENT] Abnormal crowd velocity: 34.6 px/frame
+2026-02-24 10:15:07,217 [INFO] [EVENT] Abnormal crowd velocity: 28.3 px/frame
+2026-02-24 10:15:07,345 [INFO] [EVENT] Person entryed via Main Entrance
+2026-02-24 10:15:07,346 [INFO] [EVENT] Abnormal crowd velocity: 27.3 px/frame
+2026-02-24 10:15:07,478 [INFO] [EVENT] Abnormal crowd velocity: 22.6 px/frame
+2026-02-24 10:15:07,605 [INFO] [EVENT] Abnormal crowd velocity: 17.9 px/frame
+2026-02-24 10:15:08,576 [INFO] [EVENT] Loitering detected: ID 526 for 5.1s
+2026-02-24 10:15:16,058 [INFO] [EVENT] Loitering detected: ID 535 for 5.0s
+2026-02-24 10:15:23,534 [INFO] [EVENT] Loitering detected: ID 543 for 5.8s
+2026-02-24 10:15:25,218 [INFO] [EVENT] Loitering detected: ID 545 for 5.7s
+2026-02-24 10:15:29,522 [INFO] [EVENT] Loitering detected: ID 548 for 5.0s
+2026-02-24 10:15:34,106 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:15:34,265 [INFO] Shutdown signal received.
+2026-02-24 10:15:34,281 [INFO] Cleaning up resources...
+2026-02-24 10:15:34,358 [INFO] Shutdown Complete.
+2026-02-24 10:15:44,199 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:15:55,669 [INFO] [EVENT] Loitering detected: ID 558 for 5.3s
+2026-02-24 10:16:08,401 [INFO] [EVENT] Abnormal crowd velocity: 20.2 px/frame
+2026-02-24 10:16:08,528 [INFO] [EVENT] Abnormal crowd velocity: 28.6 px/frame
+2026-02-24 10:16:09,194 [INFO] [EVENT] Abnormal crowd velocity: 41.7 px/frame
+2026-02-24 10:16:09,316 [INFO] [EVENT] Abnormal crowd velocity: 24.1 px/frame
+2026-02-24 10:16:09,465 [INFO] [EVENT] Abnormal crowd velocity: 15.4 px/frame
+2026-02-24 10:16:12,691 [INFO] [EVENT] Loitering detected: ID 535 for 5.1s
+2026-02-24 10:16:19,668 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:16:20,282 [INFO] [EVENT] Person exited via Main Entrance
+2026-02-24 10:16:21,143 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:21,348 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:21,496 [INFO] [EVENT] Person entryed via Main Entrance
+2026-02-24 10:16:21,498 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:21,648 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:21,802 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:21,942 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:22,087 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:22,234 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:16:24,518 [INFO] [EVENT] Abnormal crowd velocity: 15.0 px/frame
+2026-02-24 10:16:27,286 [INFO] [EVENT] Loitering detected: ID 535 for 5.3s
+2026-02-24 10:16:28,319 [INFO] [EVENT] Abnormal crowd velocity: 24.0 px/frame
+2026-02-24 10:16:28,854 [INFO] [EVENT] Abnormal crowd velocity: 34.0 px/frame
+2026-02-24 10:16:28,996 [INFO] [EVENT] Abnormal crowd velocity: 37.2 px/frame
+2026-02-24 10:16:29,136 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 10:17:24,665 [INFO] Shutdown signal received.
+2026-02-24 10:17:28,968 [INFO] [EVENT] Loitering detected: ID 592 for 5.0s
+2026-02-24 10:17:30,952 [INFO] Shutdown signal received.
+2026-02-24 10:17:31,819 [INFO] [EVENT] Loitering detected: ID 594 for 5.0s
+2026-02-24 10:17:32,597 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:17:34,058 [INFO] [EVENT] Loitering detected: ID 593 for 5.2s
+2026-02-24 10:18:02,996 [INFO] Initializing Edge AI System...
+2026-02-24 10:18:03,737 [INFO] Loaded 5 active rules.
+2026-02-24 10:18:03,737 [INFO] All components initialized successfully.
+2026-02-24 10:18:03,747 [INFO] System Started in Background Thread.
+2026-02-24 10:18:04,949 [INFO] Processing QA query: hi
+2026-02-24 10:18:04,952 [INFO] Calling Ollama API with model: gemma3
+2026-02-24 10:18:08,942 [INFO] Processing QA query: tell me the number of people in frame?
+2026-02-24 10:18:08,945 [INFO] Calling Ollama API with model: gemma3
+2026-02-24 10:18:17,721 [INFO] [EVENT] Loitering detected: ID 1 for 10.1s
+2026-02-24 10:18:17,750 [INFO] [EVENT] Loitering detected: ID 2 for 10.1s
+2026-02-24 10:19:00,574 [INFO] Processing QA query: How many people are detected?
+2026-02-24 10:19:00,598 [INFO] Calling Ollama API with model: gemma3
+2026-02-24 10:19:44,349 [INFO] [EVENT] Person entryed via Main Entrance
+2026-02-24 10:19:46,268 [INFO] [EVENT] Abnormal crowd velocity: 17.2 px/frame
+2026-02-24 10:19:46,724 [INFO] [EVENT] Abnormal crowd velocity: 21.2 px/frame
+2026-02-24 10:19:47,161 [INFO] [EVENT] Abnormal crowd velocity: 20.7 px/frame
+2026-02-24 10:19:58,230 [INFO] [EVENT] Abnormal crowd velocity: 15.7 px/frame
+2026-02-24 10:20:01,821 [INFO] Ollama response received (82 chars)
+2026-02-24 10:20:01,901 [INFO] QA response generated successfully
+2026-02-24 10:20:10,867 [INFO] [EVENT] Loitering detected: ID 8 for 6.1s
+2026-02-24 10:20:11,170 [ERROR] Ollama request timed out after 120 seconds.
+2026-02-24 10:20:11,244 [INFO] QA response generated successfully
+2026-02-24 10:20:13,778 [INFO] [EVENT] Abnormal crowd velocity: 16.0 px/frame
+2026-02-24 10:20:20,356 [INFO] [EVENT] Loitering detected: ID 8 for 5.1s
+2026-02-24 10:20:43,268 [INFO] [EVENT] Loitering detected: ID 21 for 5.1s
+2026-02-24 10:21:02,732 [ERROR] Ollama request timed out after 120 seconds.
+2026-02-24 10:21:02,741 [INFO] QA response generated successfully
+2026-02-24 10:21:16,319 [INFO] [EVENT] Loitering detected: ID 21 for 8.4s
+2026-02-24 10:22:26,025 [INFO] [EVENT] Loitering detected: ID 24 for 5.4s
+2026-02-24 10:22:26,072 [INFO] Shutdown signal received.
+2026-02-24 10:22:26,101 [INFO] Cleaning up resources...
+2026-02-24 10:22:26,644 [INFO] Shutdown Complete.
+2026-02-24 10:24:27,812 [INFO] Shutdown signal received.
+2026-02-24 10:24:34,426 [INFO] Shutdown signal received.
+2026-02-24 10:25:07,414 [INFO] Initializing Edge AI System...
+2026-02-24 10:25:08,015 [INFO] Loaded 5 active rules.
+2026-02-24 10:25:08,015 [INFO] All components initialized successfully.
+2026-02-24 10:25:08,021 [INFO] System Started in Background Thread.
+2026-02-24 10:25:10,916 [INFO] [EVENT] Person exited via Main Entrance
+2026-02-24 10:25:14,685 [INFO] [EVENT] Loitering detected: ID 1 for 5.0s
+2026-02-24 10:25:18,109 [INFO] [EVENT] Abnormal crowd velocity: 15.4 px/frame
+2026-02-24 10:25:18,202 [INFO] [EVENT] Abnormal crowd velocity: 15.6 px/frame
+2026-02-24 10:25:47,521 [INFO] Processing QA query: hi
+2026-02-24 10:25:47,523 [INFO] Calling Ollama API with model: gemma3
+2026-02-24 10:25:49,383 [INFO] [EVENT] Loitering detected: ID 8 for 5.8s
+2026-02-24 10:25:51,154 [INFO] [EVENT] Loitering detected: ID 7 for 5.2s
+2026-02-24 10:26:16,632 [INFO] [EVENT] Loitering detected: ID 12 for 5.3s
+2026-02-24 10:26:17,197 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:26:27,765 [INFO] Ollama response received (147 chars)
+2026-02-24 10:26:27,824 [INFO] QA response generated successfully
+2026-02-24 10:26:41,583 [INFO] [EVENT] Loitering detected: ID 26 for 5.2s
+2026-02-24 10:26:48,362 [INFO] [EVENT] Loitering detected: ID 8 for 5.1s
+2026-02-24 10:26:51,492 [INFO] [EVENT] Abnormal crowd velocity: 16.5 px/frame
+2026-02-24 10:26:51,672 [INFO] [EVENT] Abnormal crowd velocity: 16.6 px/frame
+2026-02-24 10:26:54,746 [INFO] [EVENT] Loitering detected: ID 33 for 5.1s
+2026-02-24 10:27:00,081 [INFO] [EVENT] Loitering detected: ID 39 for 6.2s
+2026-02-24 10:27:04,051 [INFO] [EVENT] Loitering detected: ID 12 for 5.1s
+2026-02-24 10:27:25,369 [INFO] [EVENT] Loitering detected: ID 40 for 9.6s
+2026-02-24 10:27:31,464 [INFO] [EVENT] Abnormal crowd velocity: 38.4 px/frame
+2026-02-24 10:27:32,285 [INFO] [EVENT] Abnormal crowd velocity: 35.5 px/frame
+2026-02-24 10:27:34,414 [INFO] [EVENT] Abnormal crowd velocity: 24.2 px/frame
+2026-02-24 10:27:35,807 [INFO] [EVENT] Abnormal crowd velocity: 23.3 px/frame
+2026-02-24 10:27:36,530 [INFO] [EVENT] Abnormal crowd velocity: 23.2 px/frame
+2026-02-24 10:28:02,705 [INFO] [EVENT] Loitering detected: ID 51 for 5.7s
+2026-02-24 10:28:02,723 [INFO] [EVENT] Loitering detected: ID 40 for 5.1s
+2026-02-24 10:28:13,443 [INFO] [EVENT] Loitering detected: ID 39 for 5.5s
+2026-02-24 10:28:24,873 [INFO] [EVENT] Abnormal crowd velocity: 18.6 px/frame
+2026-02-24 10:28:25,176 [INFO] [EVENT] Abnormal crowd velocity: 17.9 px/frame
+2026-02-24 10:28:34,281 [INFO] [EVENT] Loitering detected: ID 55 for 5.3s
+2026-02-24 10:28:36,201 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:29:01,263 [INFO] [EVENT] Loitering detected: ID 71 for 5.2s
+2026-02-24 10:29:03,531 [INFO] [EVENT] Abnormal crowd velocity: 18.4 px/frame
+2026-02-24 10:29:03,758 [INFO] [EVENT] Abnormal crowd velocity: 18.0 px/frame
+2026-02-24 10:29:05,668 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:29:06,203 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:29:06,535 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:29:06,761 [INFO] [EVENT] Crowd density detected: 6 people in Central Plaza Crowd
+2026-02-24 10:29:16,215 [INFO] [EVENT] Loitering detected: ID 64 for 6.0s
+2026-02-24 10:29:35,770 [INFO] [EVENT] Abnormal crowd velocity: 16.5 px/frame
+2026-02-24 10:29:38,184 [INFO] [EVENT] Abnormal crowd velocity: 17.9 px/frame
+2026-02-24 10:29:38,437 [WARNING] Occupancy Alarm! Count: 6 > 5
+2026-02-24 10:29:47,264 [INFO] Processing QA query: hi
+2026-02-24 10:29:47,285 [INFO] Calling Ollama API with model: gemma3
+2026-02-24 10:29:48,929 [INFO] [EVENT] Loitering detected: ID 64 for 5.4s
+2026-02-24 10:30:21,577 [INFO] Ollama response received (167 chars)
+2026-02-24 10:30:21,595 [INFO] QA response generated successfully
+2026-02-24 10:30:22,274 [INFO] [EVENT] Abnormal crowd velocity: 18.1 px/frame
+2026-02-24 10:30:22,596 [INFO] [EVENT] Abnormal crowd velocity: 21.5 px/frame
+2026-02-24 10:30:22,858 [INFO] [EVENT] Abnormal crowd velocity: 23.3 px/frame
+2026-02-24 10:30:23,181 [INFO] [EVENT] Abnormal crowd velocity: 18.4 px/frame
+2026-02-24 10:30:23,875 [INFO] [EVENT] Abnormal crowd velocity: 19.0 px/frame
+2026-02-24 10:30:24,144 [INFO] [EVENT] Abnormal crowd velocity: 20.2 px/frame
+2026-02-24 10:30:24,392 [INFO] [EVENT] Abnormal crowd velocity: 29.2 px/frame
+2026-02-24 10:30:24,645 [INFO] [EVENT] Abnormal crowd velocity: 34.2 px/frame
+2026-02-24 10:30:25,090 [INFO] [EVENT] Abnormal crowd velocity: 24.4 px/frame
+2026-02-24 10:30:25,401 [INFO] [EVENT] Abnormal crowd velocity: 22.2 px/frame
+2026-02-24 10:30:29,464 [INFO] [EVENT] Loitering detected: ID 64 for 5.3s
+2026-02-24 10:30:57,587 [INFO] [EVENT] Loitering detected: ID 92 for 5.3s

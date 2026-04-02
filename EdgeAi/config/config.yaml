@@ -1,0 +1,62 @@
+system:
+  fps: 30
+  resolution: [1280, 720]
+  
+input:
+  source: 0  # 0 for webcam, or path to video file/RTSP stream
+
+inference:
+  model_path: "yolov8n.pt"  # Will be downloaded automatically if not present
+  confidence_threshold: 0.5
+  iou_threshold: 0.45
+  classes: [0, 24, 26, 28]  # 0:Person, 24:Backpack, 26:Handbag, 28:Suitcase
+
+display:
+  enabled: true
+  window_name: "Edge AI Surveillance"
+
+privacy:
+  enabled: true
+  method: "gaussian" # or "pixelate"
+  kernel_size: 31
+
+rules:
+  line_crossing:
+    enabled: true
+    name: "Main Entrance"
+    p1: [200, 400]
+    p2: [1000, 400]
+  
+  zone_intrusion:
+    enabled: true
+    name: "Restricted Area"
+    points: [[50, 50], [300, 50], [300, 300], [50, 300]]
+    
+  loitering:
+    enabled: true
+    name: "Loitering Alert"
+    time_threshold: 5.0
+
+  crowd_analysis:
+    enabled: true
+    name: "Central Plaza Crowd"
+    max_density: 5           # Max people allowed in zone
+    dispersion_threshold: 3  # Sudden drop in count (panic dispersion)
+    abnormal_velocity: 15.0  # Avg pixels/frame indicative of running
+    points: [[100, 100], [1180, 100], [1180, 620], [100, 620]]
+
+
+  unattended_object:
+    enabled: true
+    name: "Unattended Luggage"
+    time_threshold: 10.0     # Time (s) before object is considered suspicious
+    distance_threshold: 200  # Distance (px) from any person to be considered "unattended"
+
+# LLM & Alarm Configuration
+llm:
+  provider: "ollama"       # Options: "ollama", "llama-cpp"
+  model: "gemma3"          # Model name (Ollama) or path (llama-cpp)
+
+occupancy_threshold: 5     # People count to trigger alarm
+enable_beep: true          # Enable audible alarm on occupancy threshold violation
+

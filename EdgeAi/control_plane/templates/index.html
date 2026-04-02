@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge AI Operator Console</title>
+    <!-- Simple CSS Framework (MVP.css) for clean look without heavy assets -->
+    <link rel="stylesheet" href="https://unpkg.com/mvp.css">
+    <style>
+        :root {
+            --color-bg: #1a1a1a;
+            --color-text: #e0e0e0;
+            --color-surface: #2a2a2a;
+            --color-surface-hover: #3a3a3a;
+            --color-accent: #00d1b2;
+            --color-danger: #ff3860;
+            --color-warning: #ffdd57;
+            --color-success: #23d160;
+            --color-info: #209cee;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        .panel {
+            background: var(--color-surface);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            margin-bottom: 20px;
+            border: 1px solid #333;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: var(--color-accent);
+            margin-top: 0;
+        }
+
+        /* Video Feed */
+        .video-container {
+            width: 100%;
+            border: 2px solid #444;
+            border-radius: 4px;
+            overflow: hidden;
+            background: #000;
+            position: relative;
+        }
+
+        img#feed {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Controls */
+        .controls {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: opacity 0.2s;
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            background-color: #555 !important;
+        }
+
+        button.start {
+            background-color: var(--color-success);
+            color: #fff;
+        }
+
+        button.stop {
+            background-color: var(--color-danger);
+            color: #fff;
+        }
+
+        button.refresh {
+            background-color: #4a4a4a;
+            color: #fff;
+        }
+
+        /* Status Badges */
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+
+        .status-badge.running {
+            background-color: rgba(35, 209, 96, 0.2);
+            color: var(--color-success);
+            border: 1px solid var(--color-success);
+        }
+
+        .status-badge.stopped {
+            background-color: rgba(255, 56, 96, 0.2);
+            color: var(--color-danger);
+            border: 1px solid var(--color-danger);
+        }
+
+        .status-badge.paused {
+            background-color: rgba(255, 221, 87, 0.2);
+            color: var(--color-warning);
+            border: 1px solid var(--color-warning);
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stat-tile {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .stat-tile .value {
+            display: block;
+            font-size: 2em;
+            font-weight: bold;
+            color: var(--color-text);
+        }
+
+        .stat-tile .label {
+            font-size: 0.85em;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Logs */
+        .log-container {
+            height: 300px;
+            overflow-y: auto;
+            background: #111;
+            padding: 10px;
+            font-family: monospace;
+            border: 1px solid #444;
+            border-radius: 4px;
+        }
+
+        .log-entry {
+            margin-bottom: 5px;
+            padding: 8px;
+            border-bottom: 1px solid #333;
+            border-left: 3px solid transparent;
+            font-size: 0.9em;
+        }
+
+        .log-entry.intrusion {
+            border-left-color: var(--color-danger);
+            background: rgba(255, 56, 96, 0.1);
+        }
+
+        .log-entry.loitering {
+            border-left-color: var(--color-warning);
+            background: rgba(255, 221, 87, 0.1);
+        }
+
+        .log-entry.entry-exit {
+            border-left-color: var(--color-info);
+            background: rgba(32, 156, 238, 0.1);
+        }
+
+        .log-entry.line_crossing {
+            border-left-color: var(--color-info);
+            background: rgba(32, 156, 238, 0.1);
+        }
+
+        .log-entry.crowd_density {
+            border-left-color: #ff9f43;
+            /* Orange */
+            background: rgba(255, 159, 67, 0.1);
+        }
+
+        .log-entry.crowd_dispersion {
+            border-left-color: #ee5253;
+            /* Red-Orange */
+            background: rgba(238, 82, 83, 0.1);
+        }
+
+        .log-entry.unattended_object {
+            border-left-color: #ff3860;
+            /* Red */
+            background: rgba(255, 56, 96, 0.25);
+            /* More visible */
+            font-weight: bold;
+            animation: pulse-red 2s infinite;
+        }
+
+        .log-entry.abnormal_motion {
+            border-left-color: #a55eea;
+            /* Purple */
+            background: rgba(165, 94, 234, 0.1);
+        }
+
+        @keyframes pulse-red {
+            0% {
+                box-shadow: 0 0 0 0 rgba(255, 56, 96, 0.4);
+            }
+
+            70% {
+                box-shadow: 0 0 0 5px rgba(255, 56, 96, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(255, 56, 96, 0);
+            }
+        }
+
+        /* Active Tracks Table */
+        .track-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9em;
+        }
+
+        .track-table th {
+            text-align: left;
+            color: #888;
+            padding: 5px;
+            border-bottom: 1px solid #444;
+        }
+
+        .track-table td {
+            padding: 5px;
+            border-bottom: 1px solid #333;
+        }
+
+        .track-table tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        /* Loading */
+        #connection-status {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            padding: 5px 15px;
+            background: var(--color-warning);
+            color: #000;
+            border-radius: 20px;
+            font-weight: bold;
+            display: none;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.4;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="connection-status">Connecting...</div>
+
+    <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <h1>Edge AI Console</h1>
+            <span id="system-status-badge" class="status-badge stopped">STOPPED</span>
+        </div>
+        <div class="controls" style="margin: 0;">
+            <button id="btn-start" class="start" onclick="sendCommand('start')">Start</button>
+            <button id="btn-stop" class="stop" onclick="sendCommand('stop')">Stop</button>
+            <!-- <button class="refresh" onclick="updateStatus()">↻</button> -->
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Main Column: Video -->
+        <div class="main-col">
+            <div class="panel">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                    <h2>Live Feed</h2>
+                    <span style="color: #666; font-size: 0.9em" id="source-text">Source: -</span>
+                </div>
+                <div class="video-container">
+                    <img id="feed" src="/api/video_feed" alt="Video Feed">
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Event Log</h2>
+                <div id="event-log" class="log-container">
+                    <!-- Events will populate here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Side Column: Stats & Config -->
+        <div class="side-col">
+            <!-- Key Metrics -->
+            <div class="stats-grid">
+                <div class="stat-tile">
+                    <span class="value" id="fps-text">0.0</span>
+                    <span class="label">FPS</span>
+                </div>
+                <div class="stat-tile">
+                    <span class="value" id="uptime-text">0s</span>
+                    <span class="label">Uptime</span>
+                </div>
+                <div class="stat-tile">
+                    <span class="value" id="active-people-text">0</span>
+                    <span class="label">👥 Active</span>
+                </div>
+                <div class="stat-tile">
+                    <span class="value" id="recent-alerts-text">0</span>
+                    <span class="label">🚨 Alerts (1m)</span>
+                </div>
+            </div>
+
+            <!-- Active Tracks -->
+            <div class="panel">
+                <h2>Active People</h2>
+                <div style="max-height: 200px; overflow-y: auto;">
+                    <table class="track-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Type</th>
+                                <th>Duration</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tracks-body">
+                            <!-- Tracks go here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- System Info -->
+            <div class="panel">
+                <h3>System Info</h3>
+                <div style="font-size: 0.9em; line-height: 1.6;">
+                    <div>Active Rules: <span id="rules-text" style="color: var(--color-accent);">-</span></div>
+                    <!-- Add more debug info here if needed -->
+                </div>
+            </div>
+
+            <!-- AI Assistant -->
+            <div class="panel">
+                <h2>AI Assistant</h2>
+                <div id="chat-history"
+                    style="height: 200px; overflow-y: auto; background: #000; padding: 10px; margin-bottom: 10px; border-radius: 4px; font-size: 0.9em;">
+                </div>
+                <div style="display: flex; gap: 5px;">
+                    <input type="text" id="chat-input" placeholder="Ask about events..."
+                        style="flex: 1; padding: 8px; border-radius: 4px; border: 1px solid #444; background: #222; color: #fff;">
+                    <button onclick="sendChat()"
+                        style="padding: 8px 15px; background: var(--color-info); color: white; border: none; border-radius: 4px;">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = "/api";
+
+        async function sendChat() {
+            const input = document.getElementById('chat-input');
+            const history = document.getElementById('chat-history');
+            const q = input.value.trim();
+            if (!q) return;
+
+            // Append User Msg
+            const userDiv = document.createElement('div');
+            userDiv.style.marginBottom = "5px";
+            userDiv.style.color = "#aaa";
+            userDiv.innerHTML = `<strong>You:</strong> ${q}`;
+            history.appendChild(userDiv);
+
+            input.value = '';
+            history.scrollTop = history.scrollHeight;
+
+            // Loading with animation
+            const loadingId = 'loading-' + Date.now();
+            const loadingDiv = document.createElement('div');
+            loadingDiv.id = loadingId;
+            loadingDiv.style.marginBottom = '5px';
+            loadingDiv.style.color = 'var(--color-accent)';
+            loadingDiv.innerHTML = '<span style="animation: pulse 1.5s infinite;">⏳ Generating response...</span>';
+            history.appendChild(loadingDiv);
+            history.scrollTop = history.scrollHeight;
+
+            try {
+                // Use AbortController for timeout (3 minutes for slow models)
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 180000);
+
+                const res = await fetch('/api/qa', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ q: q }),
+                    signal: controller.signal
+                });
+
+                clearTimeout(timeoutId);
+
+                if (!res.ok) throw new Error(`API Error (${res.status})`);
+
+                const data = await res.json();
+
+                // Remove loading
+                const loader = document.getElementById(loadingId);
+                if (loader) loader.remove();
+
+                // Append Bot Msg
+                const botDiv = document.createElement('div');
+                botDiv.style.marginBottom = "10px";
+                botDiv.style.color = "var(--color-success)";
+                botDiv.innerHTML = `<strong>AI:</strong> ${data.answer}`;
+                history.appendChild(botDiv);
+
+            } catch (e) {
+                const loader = document.getElementById(loadingId);
+                if (e.name === 'AbortError') {
+                    if (loader) loader.innerHTML = '❌ Request timed out. LLM may be overloaded.';
+                } else {
+                    if (loader) loader.innerHTML = `❌ Error: ${e.message}`;
+                }
+            }
+            history.scrollTop = history.scrollHeight;
+        }
+
+        // Enter key support
+        document.getElementById('chat-input').addEventListener('keypress', function (e) {
+            if (e.key === 'Enter') sendChat();
+        });
+
+        async function sendCommand(cmd) {
+            try {
+                const res = await fetch(`${API_BASE}/control`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ command: cmd })
+                });
+                const data = await res.json();
+                updateStatus();
+                if (cmd === 'start') {
+                    setTimeout(() => {
+                        document.getElementById('feed').src = `${API_BASE}/video_feed?t=${Date.now()}`;
+                    }, 1000);
+                }
+            } catch (e) {
+                console.error("Command failed", e);
+            }
+        }
+
+        async function updateStatus() {
+            try {
+                const res = await fetch(`${API_BASE}/status`);
+                if (!res.ok) throw new Error("Offline");
+
+                const data = await res.json();
+
+                // 1. Status Badge
+                const badge = document.getElementById('system-status-badge');
+                badge.textContent = data.running ? "RUNNING" : "STOPPED";
+                badge.className = `status-badge ${data.running ? 'running' : 'stopped'}`;
+
+                // 2. Buttons
+                document.getElementById('btn-start').disabled = data.running;
+                document.getElementById('btn-stop').disabled = !data.running;
+
+                // 3. Stats
+                document.getElementById('fps-text').textContent = data.fps.toFixed(1);
+                document.getElementById('uptime-text').textContent = formatTime(data.uptime_seconds);
+                document.getElementById('source-text').textContent = `Source: ${data.camera_source}`;
+                document.getElementById('rules-text').textContent = data.active_rules.join(", ") || "None";
+
+                // New Stats
+                document.getElementById('active-people-text').textContent = data.active_people_count;
+                document.getElementById('recent-alerts-text').textContent = data.recent_alert_count;
+                document.getElementById('recent-alerts-text').style.color = data.recent_alert_count > 0 ? 'var(--color-danger)' : 'inherit';
+
+                // 4. Active Tracks Table
+                updateTracksTable(data.active_tracks || []);
+
+                document.getElementById('connection-status').style.display = 'none';
+            } catch (e) {
+                console.error(e);
+                document.getElementById('connection-status').textContent = "Connection Lost";
+                document.getElementById('connection-status').style.display = 'block';
+            }
+        }
+
+        function updateTracksTable(tracks) {
+            const tbody = document.getElementById('tracks-body');
+            tbody.innerHTML = '';
+
+            if (tracks.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="4" style="text-align:center; color:#666;">No active tracks</td></tr>';
+                return;
+            }
+
+            tracks.forEach(t => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td><strong>#${t.id}</strong></td>
+                    <td style="text-transform: capitalize;">${t.label}</td>
+                    <td>${t.duration.toFixed(1)}s</td>
+                    <td><span style="color: var(--color-success)">●</span> Active</td>
+                `;
+                tbody.appendChild(row);
+            });
+        }
+
+        async function updateEvents() {
+            try {
+                const res = await fetch(`${API_BASE}/events`);
+                const events = await res.json();
+
+                const container = document.getElementById('event-log');
+                container.innerHTML = '';
+
+                events.forEach(evt => {
+                    const div = document.createElement('div');
+                    // Map evt.type to CSS class (handle likely variations)
+                    let typeClass = evt.type.toLowerCase();
+                    if (typeClass.includes("intrusion")) typeClass = "intrusion";
+                    else if (typeClass.includes("loiter")) typeClass = "loitering";
+                    else if (typeClass.includes("crowd")) typeClass = "crowd_density";
+                    else if (typeClass.includes("unattended")) typeClass = "unattended_object";
+                    else if (typeClass.includes("abnormal")) typeClass = "abnormal_motion";
+
+                    div.className = `log-entry ${typeClass}`;
+
+                    const timeStr = evt.timestamp.split('T')[1].split('.')[0];
+                    div.innerHTML = `
+                        <div style="display:flex; justify-content:space-between;">
+                            <strong>${evt.type.toUpperCase()}</strong>
+                            <span style="color: #888; font-size:0.8em;">${timeStr}</span>
+                        </div>
+                        <div style="margin-top:2px;">${evt.msg}</div>
+                    `;
+                    container.appendChild(div);
+                });
+            } catch (e) {
+                console.error("Failed to fetch events", e);
+            }
+        }
+
+        function formatTime(seconds) {
+            if (seconds < 60) return `${Math.floor(seconds)}s`;
+            const h = Math.floor(seconds / 3600);
+            const m = Math.floor((seconds % 3600) / 60);
+            return h > 0 ? `${h}h ${m}m` : `${m}m ${Math.floor(seconds % 60)}s`;
+        }
+
+        // Poll for updates
+        setInterval(updateStatus, 1000);
+        setInterval(updateEvents, 2000);
+        updateStatus();
+    </script>
+</body>
+
+</html>
